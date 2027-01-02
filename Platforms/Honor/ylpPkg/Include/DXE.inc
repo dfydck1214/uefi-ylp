@@ -12,6 +12,7 @@
   INF ArmPkg/Drivers/TimerDxe/TimerDxe.inf
 
   INF Binaries/ylp/QcomPkg/Drivers/SmemDxe/SmemDxe.inf
+  INF Binaries/ylp/QcomPkg/Drivers/DALSys/DALSys.inf
   INF Binaries/ylp/QcomPkg/Drivers/ChipInfo/ChipInfo.inf
   INF Binaries/ylp/QcomPkg/Drivers/PlatformInfoDxeDriver/PlatformInfoDxeDriver.inf
   INF Binaries/ylp/QcomPkg/Drivers/HWIODxeDriver/HWIODxeDriver.inf
